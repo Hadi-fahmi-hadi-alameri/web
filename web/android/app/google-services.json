@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "227918951493",
+    "project_id": "restaurant-project-b4312",
+    "storage_bucket": "restaurant-project-b4312.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227918951493:android:5c48fa1a97ebf1794adf2c",
+        "android_client_info": {
+          "package_name": "com.example.restaurant_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "227918951493-n54qlefsl7k1ctndrh7dms4s3v4tgqhe.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.restaurant_app",
+            "certificate_hash": "574a86fd8e306b4786d301579a1fac6142ed4ab6"
+          }
+        },
+        {
+          "client_id": "227918951493-aemv8g0i2nga4dkfkoj7n6i0am7lv8v4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRizB4tYMNn-eNPlHn0Mqc5vuExzusfTc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "227918951493-aemv8g0i2nga4dkfkoj7n6i0am7lv8v4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
